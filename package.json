@@ -1,0 +1,19 @@
+{
+  "name": "moviechoice",
+  "version": "1.0.0",
+  "description": "Pick a genre, Bollywood or Hollywood, movie or series - get the top 20 titles ranked by IMDb rating with a short plot.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  },
+  "license": "MIT"
+}
